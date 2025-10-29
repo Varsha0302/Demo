@@ -14,6 +14,6 @@
   }else{
 	  int a=statement.executeUpdate("insert into brands(name)values('"+name+"')");
 	   response.sendRedirect("admin_message.jsp?message=Brand Added Successfully");
-
+     varsha
   }
 %>
